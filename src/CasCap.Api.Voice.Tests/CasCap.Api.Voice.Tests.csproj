@@ -5,6 +5,8 @@
     <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
     <RootNamespace>CasCap.Tests</RootNamespace>
     <IsTestProject>true</IsTestProject>
+    <UseMicrosoftTestingPlatformRunner>true</UseMicrosoftTestingPlatformRunner>
+    <TestingPlatformDotnetTestSupport>true</TestingPlatformDotnetTestSupport>
   </PropertyGroup>
 
   <ItemGroup>
